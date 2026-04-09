@@ -1,0 +1,54 @@
+.contenedor {
+  background-color: rgb(134, 42, 165);
+  display: grid;
+  grid-gap: 5px;
+  grid-template-columns: 1fr 1fr 2fr;
+  grid-template-rows: 1fr 1fr 5fr 1fr;
+  grid-template-areas:
+    "titulo titulo titulo"
+    "menu menu menu"
+    "carr1 carr2 carrusel "
+    " pie  pie    pie";
+}
+.titulo {
+  background-color: rgb(134, 42, 165);
+  grid-area: titulo;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.menu {
+  background-color: rgba(113, 113, 167, 0.566);
+  grid-area: menu;
+}
+.carr1 {
+  background-color: rgb(134, 42, 165);
+  grid-area: carr1;
+}
+.carr2 {
+  background-color: rgb(134, 42, 165);
+  grid-area: carr2;
+}
+.carrusel {
+  background-color: rgb(134, 42, 165);
+  grid-area: carrusel;
+}
+.pie {
+  background-color: rgba(155, 10, 223, 0.18);
+  grid-area: pie;
+}
+#h1 {
+  color: aliceblue;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-align: center;
+}
+h5 {
+  color: rgb(255, 0, 115);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-align: center;
+  padding: 10px;
+}
+img {
+  width: 550px;
+  height: 300px;
+}
